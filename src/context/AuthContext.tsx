@@ -31,9 +31,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setUser({
           id: u.id,
           email: u.email,
-          name: u.name ?? u.email,
-          avatarUrl: u.avatar_url,
-          createdAt: u.created_at,
+          name: u.profile?.name ?? u.email,
+          avatarUrl: u.profile?.avatar_url,
+          createdAt: u.createdAt,
         });
       }
     } catch {
